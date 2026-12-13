@@ -17,7 +17,7 @@ I'm based in Italy, open to working remotely.
 
 ### Machine learning
 
-- Robot soccer perception on HSLVision: CNN object classification, box regression and auto-labelling for humanoid robots (private repository, available on request)
+- [robot-soccer-perception](https://github.com/petermetry/robot-soccer-perception)Robot soccer perception on HSLVision: CNN object classification, box regression and auto-labelling for humanoid robots (private repository, available on request)
 
 ### GNSS
 
