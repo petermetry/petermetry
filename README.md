@@ -1,6 +1,6 @@
 # Peter Metry
 
-I'm an Aerospace Engineer, currently studying for a Master's Degree in Space and Astronautical Engineering at Sapienza University of Rome. My career is focused on Space Robotics, Earth Observation, Remote Sensing, Airborne and Satellite Payloads. I'm also training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy.
+I'm an Aerospace Engineer, currently studying for a Master's Degree in Space and Astronautical Engineering at Sapienza University of Rome. My career is focused on Robotics, Earth Observation, Remote Sensing, Airborne and Satellite Payloads. I'm also training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy.
 
 I graduated from Coventry University with a Bachelor's Degree in Mechanical Engineering, specialising in Propulsion Systems, Aerodynamics, and Control Systems. At CERN I was a robotics engineering intern in the Beams Department, and the first Coventry University student to join one of CERN's technical departments.
 
@@ -17,7 +17,7 @@ I'm based in Italy, open to working remotely.
 
 ### Machine learning
 
-- [robot-soccer-perception](https://github.com/petermetry/robot-soccer-perception)Robot soccer perception on HSLVision: CNN object classification, box regression and auto-labelling for humanoid robots (private repository, available on request)
+- [robot-soccer-perception](https://github.com/petermetry/robot-soccer-perception): Robot soccer perception on HSLVision: CNN object classification, box regression and auto-labelling for humanoid robots 
 
 ### GNSS
 
