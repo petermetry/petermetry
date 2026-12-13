@@ -1,12 +1,10 @@
 # Peter Metry
 
-I'm an aerospace engineer studying for a master's in Space and Astronautical Engineering at Sapienza University of Rome, where I focus on Earth observation, remote sensing, space robotics, and airborne and satellite payloads. I'm also training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy.
+I'm an Aerospace Engineer, currently studying for a Master's Degree in Space and Astronautical Engineering at Sapienza University of Rome. My career is focused on Space Robotics, Earth Observation, Remote Sensing, airborne and satellite payloads. I'm also training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy.
 
 I graduated from Coventry University with a First Class Honours bachelor's degree in Mechanical Engineering, specialising in aerospace, mechatronics and robotics. At CERN I was a robotics engineering intern in the Beams Department, and the first Coventry University student to join one of CERN's technical departments.
 
 I've also worked at Valeo, Volkswagen and The Knowledge Hub Universities, and at The American University in Cairo as a research assistant in modelling and simulation.
-
-Portfolio: https://petermetry.github.io/Earth-Obserrvation-and-Remote-Sensing/
 
 ## Projects
 
