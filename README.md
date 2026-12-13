@@ -1,0 +1,31 @@
+# Peter Metry
+
+I'm an aerospace engineer studying for a master's in Space and Astronautical Engineering at Sapienza University of Rome, where I focus on Earth observation, remote sensing, space robotics, and airborne and satellite payloads. I'm also training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy.
+
+I graduated from Coventry University with a First Class Honours bachelor's degree in Mechanical Engineering, specialising in aerospace, mechatronics and robotics. At CERN I was a robotics engineering intern in the Beams Department, and the first Coventry University student to join one of CERN's technical departments.
+
+I've also worked at Valeo, Volkswagen and The Knowledge Hub Universities, and at The American University in Cairo as a research assistant in modelling and simulation.
+
+Portfolio: https://petermetry.github.io
+
+## Projects
+
+### Robotics
+
+- [rl-trajectory-tracker](https://github.com/petermetry/rl-trajectory-tracker): a Franka Panda arm tracking a moving 3D path, trained with reinforcement learning (PPO)
+- [Microcontroller-Data-Acquisition](https://github.com/petermetry/Microcontroller-Data-Acquisition): serial data acquisition and live plotting for microcontrollers
+
+### Machine learning
+
+- Robot soccer perception on HSLVision: CNN object classification, box regression and auto-labelling for humanoid robots (private repository, available on request)
+
+### GNSS
+
+- [campi-flegrei-gnss](https://github.com/petermetry/campi-flegrei-gnss): GNSS deformation of the Campi Flegrei caldera and a Mogi source inversion
+- [italy-ground-motion](https://github.com/petermetry/italy-ground-motion): a national vertical-land-motion map of Italy from GNSS and EGMS InSAR
+- [gnss-positioning-engine](https://github.com/petermetry/gnss-positioning-engine): GNSS positioning from scratch, from single-point to RTK with LAMBDA
+
+### Earth observation
+
+- [emilia-romagna-flood](https://github.com/petermetry/emilia-romagna-flood): the May 2023 Emilia-Romagna flood mapped from Sentinel-2, with a design-based accuracy assessment
+- [Ship-Detection-using-SAR-Imagery](https://github.com/petermetry/Ship-Detection-using-SAR-Imagery): ship traffic in the Strait of Hormuz and the Kharg Island oil spill from Sentinel-1
