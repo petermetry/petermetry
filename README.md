@@ -15,7 +15,7 @@ I'm based in Italy, open to working remotely.
 - [rl-trajectory-tracker](https://github.com/petermetry/rl-trajectory-tracker): a Franka Panda arm tracking a moving 3D path, trained with reinforcement learning (PPO)
 - [Microcontroller-Data-Acquisition](https://github.com/petermetry/Microcontroller-Data-Acquisition): serial data acquisition and live plotting for microcontrollers
 
-### Machine learning
+### Machine Learning
 
 - [robot-soccer-perception](https://github.com/petermetry/robot-soccer-perception): Robot soccer perception on HSLVision: CNN object classification, box regression and auto-labelling for humanoid robots 
 
@@ -25,7 +25,7 @@ I'm based in Italy, open to working remotely.
 - [italy-ground-motion](https://github.com/petermetry/italy-ground-motion): a national vertical-land-motion map of Italy from GNSS and EGMS InSAR
 - [gnss-positioning-engine](https://github.com/petermetry/gnss-positioning-engine): GNSS positioning from scratch, from single-point to RTK with LAMBDA
 
-### Earth observation
+### Earth Observation and Remote Sensing
 
 - [emilia-romagna-flood](https://github.com/petermetry/emilia-romagna-flood): the May 2023 Emilia-Romagna flood mapped from Sentinel-2, with a design-based accuracy assessment
 - [Ship-Detection-using-SAR-Imagery](https://github.com/petermetry/Ship-Detection-using-SAR-Imagery): ship traffic in the Strait of Hormuz and the Kharg Island oil spill from Sentinel-1
