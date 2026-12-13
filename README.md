@@ -6,7 +6,7 @@ I graduated from Coventry University with a First Class Honours bachelor's degre
 
 I've also worked at Valeo, Volkswagen and The Knowledge Hub Universities, and at The American University in Cairo as a research assistant in modelling and simulation.
 
-Portfolio: https://petermetry.github.io
+Portfolio: https://petermetry.github.io/Earth-Obserrvation-and-Remote-Sensing/
 
 ## Projects
 
