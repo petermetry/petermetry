@@ -1,6 +1,6 @@
 # Peter Metry
 
-Aerospace engineer and roboticist (ex-CERN), studying for a Master's in Space and Astronautical Engineering at Sapienza University of Rome. I work on robotics, Earth observation, remote sensing, and airborne and satellite payloads, and I build reproducible pipelines that go from raw sensor data to validated results.
+Aerospace engineer and roboticist (ex-CERN), studying for a Master's in Space and Astronautical Engineering at Sapienza University of Rome. I work on robotics, Earth Observation, Reemote Sensing, Airborne and Satellite Payloads. I also build reproducible pipelines that go from raw sensor data to validated results.
 
 **Based in Italy (CET), open to remote work** · [Portfolio site](https://petermetry.github.io) · [LinkedIn](https://it.linkedin.com/in/petermetry) · [ORCID](https://orcid.org/0000-0003-3980-7613)
 
@@ -9,7 +9,7 @@ Aerospace engineer and roboticist (ex-CERN), studying for a Master's in Space an
 - **CERN, Beams Department:** robotics intern, and the first Coventry University student to join one of CERN's technical departments
 - **Valeo, Volkswagen, The Knowledge Hub Universities and The American University in Cairo:** additive and destructive manufacturing, linear control theory and numerical simulation (CFD, circuit analysis, FEM)
 - **Coventry University:** Bachelor's in Mechanical Engineering, specialising in propulsion, aerodynamics and control systems
-- Training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy
+- **AVIOMAR Flight Academy:** Training for an EASA Private Pilot Licence (PPL(A), single-engine piston)
 
 ## Projects
 
