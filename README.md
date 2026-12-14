@@ -1,12 +1,15 @@
 # Peter Metry
 
-I'm an Aerospace Engineer, currently studying for a Master's Degree in Space and Astronautical Engineering at Sapienza University of Rome. My career is focused on Robotics, Earth Observation, Remote Sensing, Airborne and Satellite Payloads. I'm also training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy.
+Aerospace engineer and roboticist (ex-CERN), studying for a Master's in Space and Astronautical Engineering at Sapienza University of Rome. I work on robotics, Earth observation, remote sensing, and airborne and satellite payloads, and I build reproducible pipelines that go from raw sensor data to validated results.
 
-I graduated from Coventry University with a Bachelor's Degree in Mechanical Engineering, specialising in Propulsion Systems, Aerodynamics, and Control Systems. At CERN I was a robotics intern in the Beams Department, and the first Coventry University student to join one of CERN's technical departments.
+**Based in Italy (CET), open to remote work** · [Portfolio site](https://petermetry.github.io) · [LinkedIn](https://it.linkedin.com/in/petermetry) · [ORCID](https://orcid.org/0000-0003-3980-7613)
 
-I've also worked at Valeo, Volkswagen and The Knowledge Hub Universities, and at The American University in Cairo. I've also worked there mainly on Additive and Destructive Manufacturing, Linear Control Theory and Numerical Simulations (mainly CFD, Circuit Analysis, and FEM).
+## Background
 
-I'm based in Italy, open to working remotely.
+- **CERN, Beams Department:** robotics intern, and the first Coventry University student to join one of CERN's technical departments
+- **Valeo, Volkswagen, The Knowledge Hub Universities and The American University in Cairo:** additive and destructive manufacturing, linear control theory and numerical simulation (CFD, circuit analysis, FEM)
+- **Coventry University:** Bachelor's in Mechanical Engineering, specialising in propulsion, aerodynamics and control systems
+- Training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy
 
 ## Projects
 
@@ -18,7 +21,8 @@ I'm based in Italy, open to working remotely.
 
 ### Machine Learning
 
-- [robot-soccer-perception](https://github.com/petermetry/robot-soccer-perception): Robot soccer perception on HSLVision: CNN object classification, box regression and auto-labelling for humanoid robots 
+- [robot-soccer-perception](https://github.com/petermetry/robot-soccer-perception): robot soccer perception on HSLVision, with CNN object classification, box regression and auto-labelling for humanoid robots
+- behaviour-cloning-mujoco (private, available on request): push and walk policies learned from demonstrations in MuJoCo, then chained to solve Sokoban and maze navigation
 - linear-to-learned-representations (private, available on request): logistic regression, a linear SVM and a one-hidden-layer ReLU network written in NumPy and compared on linear, XOR and circles data
 
 ### GNSS
@@ -34,3 +38,7 @@ I'm based in Italy, open to working remotely.
 - valencia-flood-sar (private, available on request): the October 2024 Valencia flood mapped with Sentinel-1 SAR change detection, with a threshold-sensitivity check
 - venezuela-earthquake-insar (private, available on request): a coseismic Sentinel-1 interferogram of the June 2026 Venezuela earthquakes, checked against NISAR
 - etna-lava-sentinel2 (private, available on request): Etna's August 2026 lava flows mapped from Sentinel-2 SWIR, and why post-event change detection missed them
+
+### Open data
+
+- [geo-open-source-reports](https://github.com/petermetry/geo-open-source-reports): data-quality and metadata problems found in public GNSS and Sentinel-2 products, each with a reproduction
