@@ -14,7 +14,7 @@ I'm based in Italy, open to working remotely.
 
 - [rl-trajectory-tracker](https://github.com/petermetry/rl-trajectory-tracker): a Franka Panda arm tracking a moving 3D path, trained with reinforcement learning (PPO)
 - [Microcontroller-Data-Acquisition](https://github.com/petermetry/Microcontroller-Data-Acquisition): serial data acquisition and live plotting for microcontrollers
-- in-orbit-capture-docking (private, available on request): a 4-DOF space manipulator capturing and docking a 5 kg target, with the spacecraft held fixed and free-floating (generalized Jacobian control)
+- in-orbit-capture-docking (private, available on request): a 4-DOF robotic manipulator in space capturing and docking a 5 kg target, with the spacecraft held fixed and free-floating (generalized Jacobian control)
 
 ### Machine Learning
 
