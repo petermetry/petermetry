@@ -2,7 +2,7 @@
 
 I'm an Aerospace Engineer, currently studying for a Master's Degree in Space and Astronautical Engineering at Sapienza University of Rome. My career is focused on Robotics, Earth Observation, Remote Sensing, Airborne and Satellite Payloads. I'm also training for an EASA Private Pilot Licence (PPL(A), single-engine piston) at AVIOMAR Flight Academy.
 
-I graduated from Coventry University with a Bachelor's Degree in Mechanical Engineering, specialising in Propulsion Systems, Aerodynamics, and Control Systems. At CERN I was a robotics engineering intern in the Beams Department, and the first Coventry University student to join one of CERN's technical departments.
+I graduated from Coventry University with a Bachelor's Degree in Mechanical Engineering, specialising in Propulsion Systems, Aerodynamics, and Control Systems. At CERN I was a robotics intern in the Beams Department, and the first Coventry University student to join one of CERN's technical departments.
 
 I've also worked at Valeo, Volkswagen and The Knowledge Hub Universities, and at The American University in Cairo. I've also worked there mainly on Additive and Destructive Manufacturing, Linear Control Theory and Numerical Simulations (mainly CFD, Circuit Analysis, and FEM).
 
