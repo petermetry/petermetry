@@ -1,8 +1,8 @@
 # Peter Metry
 
-Aerospace engineer and roboticist (ex-CERN), studying for a Master's in Space and Astronautical Engineering at Sapienza University of Rome. I work on robotics, Earth Observation, Reemote Sensing, Airborne and Satellite Payloads. I also build reproducible pipelines that go from raw sensor data to validated results.
+Aerospace engineer and roboticist (ex-CERN), studying for a Master's in Space and Astronautical Engineering at Sapienza University of Rome. I work on Robotics, Earth Observation, Remote Sensing, Airborne and Satellite Payloads. In my prototypes, I feed sensor measurements back into reinforcement learning and other machine-learning models, which refine the next control signal the microcontroller sends to the actuator. I also build reproducible pipelines that go from raw sensor data to validated results.
 
-**Based in Italy (CET), open to remote work** · [Portfolio site](https://petermetry.github.io) · [LinkedIn](https://it.linkedin.com/in/petermetry) · [ORCID](https://orcid.org/0000-0003-3980-7613)
+**Based in Italy (CET), open to remote work** · [LinkedIn](https://it.linkedin.com/in/petermetry) · [ORCID](https://orcid.org/0000-0003-3980-7613)
 
 ## Background
 
