@@ -23,7 +23,7 @@ Aerospace engineer and roboticist (ex-CERN), studying for a Master's in Space an
 
 - [robot-soccer-perception](https://github.com/petermetry/robot-soccer-perception): robot soccer perception on HSLVision, with CNN object classification, box regression and auto-labelling for humanoid robots
 - behaviour-cloning-mujoco (private, available on request): push and walk policies learned from demonstrations in MuJoCo, then chained to solve Sokoban and maze navigation
-- linear-to-learned-representations (private, available on request): logistic regression, a linear SVM and a one-hidden-layer ReLU network written in NumPy and compared on linear, XOR and circles data
+- [linear-to-learned-representations](https://github.com/petermetry/linear-to-learned-representations): Logistic Regression, a linear SVM and a one-hidden-layer ReLU network written in NumPy and compared on linear, XOR and circles data
 
 ### GNSS
 
