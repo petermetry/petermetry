@@ -29,3 +29,6 @@ I'm based in Italy, open to working remotely.
 
 - [emilia-romagna-flood](https://github.com/petermetry/emilia-romagna-flood): the May 2023 Emilia-Romagna flood mapped from Sentinel-2, with a design-based accuracy assessment
 - [Ship-Detection-using-SAR-Imagery](https://github.com/petermetry/Ship-Detection-using-SAR-Imagery): ship traffic in the Strait of Hormuz and the Kharg Island oil spill from Sentinel-1
+- valencia-flood-sar (private, available on request): the October 2024 Valencia flood mapped with Sentinel-1 SAR change detection, with a threshold-sensitivity check
+- venezuela-earthquake-insar (private, available on request): a coseismic Sentinel-1 interferogram of the June 2026 Venezuela earthquakes, checked against NISAR
+- etna-lava-sentinel2 (private, available on request): Etna's August 2026 lava flows mapped from Sentinel-2 SWIR, and why post-event change detection missed them
