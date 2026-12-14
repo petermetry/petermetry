@@ -33,6 +33,7 @@ Aerospace engineer and roboticist (ex-CERN), studying for a Master's in Space an
 
 ### Earth Observation and Remote Sensing
 
+- [sar-focusing-autofocus](https://github.com/petermetry/sar-focusing-autofocus): Airborne SAR focusing and autofocus; Range-Doppler processing, range cell migration correction, depth of focus and velocity estimation, in Python
 - [emilia-romagna-flood](https://github.com/petermetry/emilia-romagna-flood): the May 2023 Emilia-Romagna flood mapped from Sentinel-2, with a design-based accuracy assessment
 - [Ship-Detection-using-SAR-Imagery](https://github.com/petermetry/Ship-Detection-using-SAR-Imagery): ship traffic in the Strait of Hormuz and the Kharg Island oil spill from Sentinel-1
 - valencia-flood-sar (private, available on request): the October 2024 Valencia flood mapped with Sentinel-1 SAR change detection, with a threshold-sensitivity check
